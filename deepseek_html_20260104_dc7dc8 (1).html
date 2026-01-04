@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="ru" prefix="og: https://ogp.me/ns#">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТОО АгроСервисБатыс - Выращивание и реализация зерновых и бобовых культур в Казахстане</title>
+    <meta name="description" content="ТОО АгроСервисБатыс - профессиональное агропредприятие в Западно-Казахстанской области. Посев, выращивание и реализация зерновых и бобовых культур оптовым покупателям.">
+    <meta name="keywords" content="зерновые, бобовые культуры, оптовая продажа, агропредприятие, Казахстан, пшеница, подсолнечник, чечевица, нут, овес, рожь">
+    
+    <!-- Open Graph метатеги для SEO -->
+    <meta property="og:title" content="ТОО АгроСервисБатыс - Профессиональное агропредприятие">
+    <meta property="og:description" content="Посев, выращивание и реализация зерновых и бобовых культур оптовым покупателям">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Иконочный шрифт Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Анимации -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <style>
+        /* Общие стили и сброс */
+        :root {
+            --primary-green: #2e7d32;
+            --dark-green: #1b5e20;
+            --light-green: #4caf50;
+            --natural-beige: #f5f5f0;
+            --natural-brown: #8d6e63;
+            --light-gray: #f9f9f9;
+            --medium-gray: #757575;
+            --dark-gray: #424242;
+            --white: #ffffff;
+            --transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            --page-transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--white);
+            overflow-x: hidden;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 1s ease forwards;
+        }
+        
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .page-content {
+            opacity: 1;
+            transform: translateY(0);
+            transition: var(--page-transition);
+        }
+        
+        .page-content.hidden {
+            opacity: 0;
+            transform: translateY(20px);
+            pointer-events: none;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+        }
+        
+        h2 {
+            font-size: 2.2rem;
+            color: var(--dark-green);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            color: var(--primary-green);
+        }
+        
+        p {
+            margin-bottom: 1.2rem;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 80px 0;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .section-light {
+            background-color: var(--light-gray);
+        }
+        
+        .section-natural {
+            background-color: var(--natural-beige);
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 14px 32px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-family: 'Montserrat', sans-serif;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            font-size: 1rem;
+        }
+        
+        .btn:hover {
+            background-color: var(--dark-green);
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--primary-green);
+            color: var(--primary-green);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--primary-green);
+            color: var(--white);
+        }
+        
+        .btn-whatsapp {
+            background-color: #25D366;
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            border-radius: 50px;
+            padding: 15px 20px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+        }
+        
+        .btn-whatsapp:hover {
+            background-color: #128C7E;
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+        
+        .btn-whatsapp i {
+            font-size: 24px;
+        }
+        
+        /* Шапка и навигация */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            transform: translateY(0);
+            transition: var(--transition);
+        }
+        
+        header.scrolled {
+            padding: 5px 0;
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            transition: var(--transition);
+        }
+        
+        header.scrolled .header-container {
+            padding: 10px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: var(--transition);
+        }
+        
+        .logo-icon {
+            color: var(--primary-green);
+            font-size: 2.5rem;
+            transition: var(--transition);
+        }
+        
+        .logo-text h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0;
+            color: var(--dark-green);
+            transition: var(--transition);
+        }
+        
+        .logo-text p {
+            font-size: 0.9rem;
+            color: var(--medium-gray);
+            margin-bottom: 0;
+        }
+        
+        header.scrolled .logo-icon {
+            font-size: 2rem;
+        }
+        
+        header.scrolled .logo-text h1 {
+            font-size: 1.5rem;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        nav a {
+            font-weight: 600;
+            color: var(--dark-gray);
+            transition: var(--transition);
+            padding: 5px 0;
+            position: relative;
+        }
+        
+        nav a:hover {
+            color: var(--primary-green);
+            transform: translateY(-2px);
+        }
+        
+        nav a.active {
+            color: var(--primary-green);
+        }
+        
+        nav a.active::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            background-color: var(--primary-green);
+            bottom: -5px;
+            left: 0;
+            animation: underlineGrow 0.3s ease;
+        }
+        
+        @keyframes underlineGrow {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--dark-green);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .mobile-menu-btn:hover {
+            transform: rotate(90deg);
+        }
+        
+        /* Главный баннер */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 180px 0 120px;
+            text-align: center;
+            color: var(--white);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        
+        .hero h1 {
+            color: var(--white);
+            margin-bottom: 25px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease 0.3s both;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            color: rgba(255, 255, 255, 0.9);
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease 0.5s both;
+        }
+        
+        .hero .btn {
+            animation: fadeInUp 1s ease 0.7s both;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Преимущества */
+        .advantages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .advantage-card {
+            background-color: var(--white);
+            border-radius: 12px;
+            padding: 40px 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .advantage-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-green), var(--light-green));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s ease;
+        }
+        
+        .advantage-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .advantage-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+        
+        .advantage-icon {
+            font-size: 3.5rem;
+            color: var(--primary-green);
+            margin-bottom: 25px;
+            transition: var(--transition);
+        }
+        
+        .advantage-card:hover .advantage-icon {
+            transform: scale(1.2) rotate(10deg);
+        }
+        
+        /* Карточки продукции с изображениями */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .product-card {
+            background-color: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .product-img {
+            height: 220px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .product-img::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.3));
+        }
+        
+        .product-content {
+            padding: 25px;
+            position: relative;
+        }
+        
+        .product-content h3 {
+            margin-bottom: 10px;
+            transition: var(--transition);
+        }
+        
+        .product-card:hover .product-content h3 {
+            color: var(--dark-green);
+        }
+        
+        .product-content p {
+            color: var(--medium-gray);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        
+        /* Изображения для разных культур */
+        .product-sunflower {
+            background-image: url('https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80');
+        }
+        
+        .product-wheat {
+            background-image: url('https://images.unsplash.com/photo-1597160308078-8b6a6c2c1f3a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80');
+        }
+        
+        .product-lentils {
+            background-image: url('https://images.unsplash.com/photo-1586201375761-83865001e31c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80');
+        }
+        
+        .product-chickpea {
+            background-image: url('https://images.unsplash.com/photo-1592921870789-04563d55041c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80');
+        }
+        
+        .product-oats {
+            background-image: url('https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80');
+        }
+        
+        .product-rye {
+            background-image: url('https://images.unsplash.com/photo-1599391404517-e7b04ab6c7b1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80');
+        }
+        
+        /* Страница "О компании" с изображением */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .about-img {
+            height: 500px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+        
+        .about-img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+        }
+        
+        .about-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .about-img:hover img {
+            transform: scale(1.05);
+        }
+        
+        .about-text h2 {
+            text-align: left;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, rgba(46, 125, 50, 0.1), rgba(76, 175, 80, 0.05));
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-5px);
+            background: linear-gradient(135deg, rgba(46, 125, 50, 0.15), rgba(76, 175, 80, 0.1));
+        }
+        
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin-bottom: 5px;
+        }
+        
+        /* Форма обратной связи */
+        .contact-form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--white);
+            border-radius: 15px;
+            padding: 50px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+        }
+        
+        .contact-form-container:hover {
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark-gray);
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .form-row {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .form-row .form-group {
+            flex: 1;
+        }
+        
+        /* Карта */
+        .map-container {
+            height: 400px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-top: 30px;
+            transition: var(--transition);
+        }
+        
+        .map-container:hover {
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+            transform: translateY(-5px);
+        }
+        
+        .map-placeholder {
+            height: 100%;
+            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .map-placeholder i {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        /* Подвал */
+        footer {
+            background: linear-gradient(135deg, var(--dark-green), #1a472a);
+            color: var(--white);
+            padding: 80px 0 30px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--light-green), var(--primary-green));
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .footer-column h3 {
+            color: var(--white);
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 40px;
+            height: 3px;
+            background-color: var(--light-green);
+            border-radius: 2px;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+            transition: var(--transition);
+        }
+        
+        .footer-links li:hover {
+            transform: translateX(5px);
+        }
+        
+        .footer-links a {
+            transition: var(--transition);
+            display: inline-block;
+        }
+        
+        .footer-links a:hover {
+            color: #a5d6a7;
+            transform: translateX(5px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.4rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .about-text h2 {
+                text-align: center;
+            }
+            
+            .hero {
+                background-attachment: scroll;
+                padding: 150px 0 100px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 15px 0;
+            }
+            
+            nav {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: rgba(255, 255, 255, 0.98);
+                backdrop-filter: blur(10px);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                padding: 30px 20px;
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: var(--transition);
+                z-index: 999;
+                border-radius: 0 0 15px 15px;
+            }
+            
+            nav.active {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 25px;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero {
+                padding: 140px 0 80px;
+                min-height: 90vh;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            section {
+                padding: 60px 0;
+            }
+            
+            .contact-form-container {
+                padding: 30px 20px;
+            }
+            
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.7rem;
+            }
+            
+            .logo-text h1 {
+                font-size: 1.5rem;
+            }
+            
+            .btn {
+                padding: 12px 25px;
+                width: 100%;
+            }
+            
+            .btn-whatsapp {
+                bottom: 20px;
+                right: 20px;
+                padding: 12px 16px;
+                font-size: 0.9rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Кнопка WhatsApp -->
+    <a href="https://wa.me/77112274719?text=Здравствуйте!%20Меня%20интересует%20сотрудничество%20с%20ТОО%20АгроСервисБатыс" class="btn btn-whatsapp" target="_blank" aria-label="Связаться через WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span>WhatsApp</span>
+    </a>
+    
+    <!-- Шапка сайта -->
+    <header id="mainHeader">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-tractor"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>АгроСервисБатыс</h1>
+                    <p>Качественное агропроизводство в Казахстане</p>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Открыть меню">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Главная</a></li>
+                    <li><a href="#about" class="nav-link">О компании</a></li>
+                    <li><a href="#products" class="nav-link">Продукция</a></li>
+                    <li><a href="#clients" class="nav-link">Клиентам</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Главный баннер -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1 class="animate__animated animate__fadeInUp">ТОО АгроСервисБатыс - Профессиональное агропредприятие</h1>
+            <p class="animate__animated animate__fadeInUp animate__delay-1s">Выращивание и реализация зерновых и бобовых культур высшего качества в Западно-Казахстанской области. Надежный партнер для оптовых покупателей с 2010 года.</p>
+            <a href="#contact" class="btn animate__animated animate__fadeInUp animate__delay-2s">Связаться с нами</a>
+        </div>
+    </section>
+    
+    <!-- Преимущества компании -->
+    <section class="section-light" id="advantages">
+        <div class="container">
+            <h2>Почему выбирают нас</h2>
+            <div class="advantages">
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>Качественные семена</h3>
+                    <p>Используем только проверенные семена высшей категории для получения лучшего урожая.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-tractor"></i>
+                    </div>
+                    <h3>Современная техника</h3>
+                    <p>Собственный парк сельскохозяйственной техники последнего поколения.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Контроль качества</h3>
+                    <p>Многоступенчатый контроль на всех этапах выращивания и хранения продукции.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Логистика</h3>
+                    <p>Организуем доставку продукции собственным и партнерским транспортом.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- О компании -->
+    <section id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Поля агропредприятия АгроСервисБатыс">
+                </div>
+                <div class="about-text">
+                    <h2>О компании</h2>
+                    <p><strong>ТОО АгроСервисБатыс</strong> - динамично развивающееся агропредприятие, специализирующееся на выращивании и реализации зерновых и бобовых культур.</p>
+                    <p>Наша компания базируется в селе Желаево, Уральская городская администрация, Западно-Казахстанской области, где благоприятные климатические условия и плодородные почвы позволяют получать высококачественный урожай.</p>
+                    <p>Мы применяем современные технологии земледелия, следим за мировыми тенденциями в агрономии и постоянно инвестируем в развитие производства.</p>
+                    <p>Наша цель - стать надежным партнером для оптовых покупателей, предоставляя стабильные объемы качественной продукции в течение всего года.</p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-text">лет на рынке</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">8</div>
+                            <div class="stat-text">культур в ассортименте</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5000+</div>
+                            <div class="stat-text">гектаров посевных площадей</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-text">постоянных клиентов</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Продукция -->
+    <section class="section-natural" id="products">
+        <div class="container">
+            <h2>Наша продукция</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">Мы специализируемся на выращивании и поставках зерновых и бобовых культур высшего качества. Все цены предоставляются по запросу в зависимости от объема и условий поставки.</p>
+            
+            <div class="products-grid">
+                <!-- Карточки продукции будут сгенерированы JavaScript -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- Для клиентов -->
+    <section id="clients">
+        <div class="container">
+            <div class="clients-content">
+                <h2>Сотрудничество с клиентами</h2>
+                <p>Мы ценим долгосрочные партнерские отношения и предлагаем выгодные условия для оптовых покупателей. Наша компания готова рассмотреть различные форматы сотрудничества.</p>
+                
+                <h3 style="margin-top: 40px;">Этапы работы</h3>
+                <div class="cooperation-steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Запрос</h3>
+                        <p>Вы отправляете заявку с указанием интересующей продукции и объемов</p>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Консультация</h3>
+                        <p>Наш менеджер связывается с вами для уточнения деталей и подготовки коммерческого предложения</p>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Договор</h3>
+                        <p>Заключаем договор поставки с четкими условиями и сроками</p>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h3>Поставка</h3>
+                        <p>Обеспечиваем отгрузку и доставку продукции согласно договоренностям</p>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#contact" class="btn">Отправить запрос на сотрудничество</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Контакты -->
+    <section class="section-light" id="contact">
+        <div class="container">
+            <h2>Контакты</h2>
+            
+            <div class="contacts-container">
+                <div class="contact-info">
+                    <h3>Свяжитесь с нами</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>улица Бирлик, 6/3, село Желаево, Уральская городская администрация, Западно-Казахстанская область</p>
+                            <p style="font-size: 0.9rem; color: #666; margin-top: 5px;">
+                                <i class="fas fa-map-pin"></i> Координаты: 51.262796, 51.500209
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+7 (711) 227-47-19</p>
+                            <p style="font-size: 0.9rem; color: #666;">Формат: 8 (711) 227-47-19</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>agroservice_batys@mail.ru</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Режим работы</h4>
+                            <p>Пн-Пт: 9:00 - 18:00<br>Сб: 9:00 - 14:00</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 30px;">
+                        <h4>Как добраться</h4>
+                        <p>Мы находимся в селе Желаево, Уральская городская администрация. Для навигации используйте координаты: 51.262796, 51.500209</p>
+                        <a href="https://maps.google.com/?q=51.262796,51.500209" class="btn" target="_blank" style="margin-top: 10px; display: inline-block;">
+                            <i class="fas fa-map-marked-alt"></i> Открыть в Google Maps
+                        </a>
+                    </div>
+                    
+                    <!-- Карта -->
+                    <div class="map-container">
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <h4>Наше местоположение</h4>
+                            <p>улица Бирлик, 6/3, село Желаево</p>
+                            <p style="margin-top: 10px; font-size: 0.9rem;">Используйте кнопку выше для навигации</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Форма обратной связи</h3>
+                    <p>Отправьте запрос, и наш менеджер свяжется с вами в течение рабочего дня.</p>
+                    
+                    <div class="contact-form-container">
+                        <form id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Ваше имя *</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="company">Компания</label>
+                                    <input type="text" id="company" name="company">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone">Телефон *</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email">Email *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="productInterest">Интересующая продукция</label>
+                                <select id="productInterest" name="productInterest">
+                                    <option value="">Выберите культуру</option>
+                                    <option value="подсолнечник">Подсолнечник</option>
+                                    <option value="озимая пшеница">Озимая пшеница</option>
+                                    <option value="яровая пшеница">Яровая пшеница</option>
+                                    <option value="чечевица">Чечевица</option>
+                                    <option value="красная чечевица">Красная чечевица</option>
+                                    <option value="зеленая чечевица">Зеленая чечевица</option>
+                                    <option value="нут">Нут</option>
+                                    <option value="овес">Овес</option>
+                                    <option value="рожь">Рожь</option>
+                                    <option value="другое">Другое</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Сообщение *</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Укажите интересующие вас объемы и другие детали сотрудничества..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn">Отправить запрос</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>АгроСервисБатыс</h3>
+                    <p>Профессиональное выращивание и реализация зерновых и бобовых культур в Западно-Казахстанской области.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home" class="footer-nav-link">Главная</a></li>
+                        <li><a href="#about" class="footer-nav-link">О компании</a></li>
+                        <li><a href="#products" class="footer-nav-link">Продукция</a></li>
+                        <li><a href="#clients" class="footer-nav-link">Клиентам</a></li>
+                        <li><a href="#contact" class="footer-nav-link">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Продукция</h3>
+                    <ul class="footer-links">
+                        <li><a href="#products" class="footer-nav-link">Подсолнечник</a></li>
+                        <li><a href="#products" class="footer-nav-link">Пшеница</a></li>
+                        <li><a href="#products" class="footer-nav-link">Чечевица</a></li>
+                        <li><a href="#products" class="footer-nav-link">Нут</a></li>
+                        <li><a href="#products" class="footer-nav-link">Овес и рожь</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> ул. Бирлик, 6/3, с. Желаево</li>
+                        <li><i class="fas fa-phone"></i> +7 (711) 227-47-19</li>
+                        <li><i class="fas fa-envelope"></i> agroservice_batys@mail.ru</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 ТОО АгроСервисБатыс. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Данные о продукции с классами для изображений
+        const products = [
+            { id: 1, name: "Подсолнечник", icon: "fas fa-sun", imageClass: "product-sunflower", description: "Высокомасличные сорта подсолнечника с отличными показателями урожайности и масличности." },
+            { id: 2, name: "Озимая пшеница", icon: "fas fa-wheat-awn", imageClass: "product-wheat", description: "Качественная озимая пшеница с высоким содержанием клейковины, подходит для производства муки высшего сорта." },
+            { id: 3, name: "Яровая пшеница", icon: "fas fa-seedling", imageClass: "product-wheat", description: "Яровая пшеница с отличными хлебопекарными качествами, выращиваемая по современным технологиям." },
+            { id: 4, name: "Чечевица", icon: "fas fa-circle", imageClass: "product-lentils", description: "Пищевая чечевица высшего качества, богатая белком и микроэлементами." },
+            { id: 5, name: "Красная чечевица", icon: "fas fa-circle", imageClass: "product-lentils", description: "Красная чечевица с быстрым временем приготовления, идеальна для супов и пюре." },
+            { id: 6, name: "Зеленая чечевица", icon: "fas fa-circle", imageClass: "product-lentils", description: "Зеленая чечевица с сохраненной оболочкой, богатая клетчаткой и витаминами." },
+            { id: 7, name: "Нут", icon: "fas fa-circle", imageClass: "product-chickpea", description: "Крупный нут (турецкий горох) с высоким содержанием белка и отличными вкусовыми качествами." },
+            { id: 8, name: "Овес", icon: "fas fa-wheat-awn", imageClass: "product-oats", description: "Пищевой овес для производства крупы, хлопьев и кормовых целей." },
+            { id: 9, name: "Рожь", icon: "fas fa-wheat-awn", imageClass: "product-rye", description: "Рожь для производства муки, комбикормов и солода." }
+        ];
+        
+        // Генерация карточек продукции
+        function renderProducts() {
+            const productsGrid = document.querySelector('.products-grid');
+            if (!productsGrid) return;
+            
+            productsGrid.innerHTML = '';
+            
+            products.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card';
+                productCard.innerHTML = `
+                    <div class="product-img ${product.imageClass}">
+                    </div>
+                    <div class="product-content">
+                        <h3>${product.name}</h3>
+                        <p>${product.description}</p>
+                        <a href="#contact" class="btn btn-outline">Запросить цену</a>
+                    </div>
+                `;
+                productsGrid.appendChild(productCard);
+            });
+        }
+        
+        // Плавная навигация
+        function smoothScrollTo(targetId) {
+            const targetElement = document.querySelector(targetId);
+            if (!targetElement) return;
+            
+            // Плавное появление/скрытие контента
+            const pageContent = document.querySelector('.page-content');
+            if (pageContent) {
+                pageContent.classList.add('hidden');
+                
+                setTimeout(() => {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Обновляем активную ссылку
+                    updateActiveNavLink(targetId);
+                    
+                    // Показываем контент снова
+                    setTimeout(() => {
+                        pageContent.classList.remove('hidden');
+                    }, 300);
+                }, 300);
+            } else {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+                updateActiveNavLink(targetId);
+            }
+        }
+        
+        // Мобильное меню
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        if (mobileMenuBtn && mainNav) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mainNav.classList.toggle('active');
+                const icon = mobileMenuBtn.querySelector('i');
+                if (icon.classList.contains('fa-bars')) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-times');
+                } else {
+                    icon.classList.remove('fa-times');
+                    icon.classList.add('fa-bars');
+                }
+            });
+            
+            // Закрытие меню при клике на ссылку
+            const navLinks = mainNav.querySelectorAll('a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = link.getAttribute('href');
+                    
+                    // Закрываем меню на мобильных
+                    mainNav.classList.remove('active');
+                    mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                    mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+                    
+                    // Плавный переход
+                    smoothScrollTo(targetId);
+                });
+            });
+        }
+        
+        // Навигация для ссылок в футере
+        const footerLinks = document.querySelectorAll('.footer-nav-link');
+        footerLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href');
+                smoothScrollTo(targetId);
+            });
+        });
+        
+        // Обработка формы
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // В реальном проекте здесь был бы код отправки данных на сервер
+                const formData = new FormData(this);
+                const data = Object.fromEntries(formData);
+                
+                // Имитация отправки с анимацией
+                const submitBtn = this.querySelector('button[type="submit"]');
+                const originalText = submitBtn.textContent;
+                
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Отправка...';
+                submitBtn.disabled = true;
+                
+                setTimeout(() => {
+                    // Имитация успешной отправки
+                    submitBtn.innerHTML = '<i class="fas fa-check"></i> Отправлено!';
+                    submitBtn.style.backgroundColor = '#4CAF50';
+                    
+                    setTimeout(() => {
+                        submitBtn.textContent = originalText;
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                        submitBtn.style.backgroundColor = '';
+                        
+                        alert('Спасибо за ваш запрос! Наш менеджер свяжется с вами в ближайшее время.');
+                        this.reset();
+                    }, 1500);
+                }, 1500);
+            });
+        }
+        
+        // Изменение активного пункта меню
+        function updateActiveNavLink(targetId = null) {
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+            
+            if (targetId) {
+                const activeLink = document.querySelector(`.nav-link[href="${targetId}"]`);
+                if (activeLink) {
+                    activeLink.classList.add('active');
+                }
+            }
+        }
+        
+        // Анимация появления секций при скролле
+        function animateOnScroll() {
+            const sections = document.querySelectorAll('section');
+            const windowHeight = window.innerHeight;
+            
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                if (sectionTop < windowHeight - 100) {
+                    section.classList.add('visible');
+                }
+            });
+        }
+        
+        // Изменение шапки при скролле
+        function updateHeaderOnScroll() {
+            const header = document.getElementById('mainHeader');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        }
+        
+        // Инициализация при загрузке страницы
+        document.addEventListener('DOMContentLoaded', function() {
+            renderProducts();
+            animateOnScroll();
+            updateHeaderOnScroll();
+            
+            // Показываем все секции, которые уже в области видимости
+            setTimeout(animateOnScroll, 100);
+        });
+        
+        // Обработчики событий скролла
+        window.addEventListener('scroll', () => {
+            animateOnScroll();
+            updateHeaderOnScroll();
+        });
+        
+        // Плавный переход при загрузке страницы
+        window.addEventListener('load', () => {
+            document.body.style.animation = 'fadeIn 1s ease forwards';
+        });
+    </script>
+</body>
+</html>
